@@ -24,5 +24,5 @@ No compilation or Visual Studio needed — the executable is ready to run.
 All operations are performed via winget — make sure it is installed on your system
 Always verify the package id before installation
 
-🖼 Screenshot
+
 <img width="1013" height="459" alt="image" src="https://github.com/user-attachments/assets/e6d37dbf-8005-49e5-9270-56ab285485cf" />
